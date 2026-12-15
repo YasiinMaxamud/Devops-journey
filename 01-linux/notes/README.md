@@ -1,33 +1,8 @@
-# Notes
+# Linux notes
 
-Add your notes here as you progress through this module.
+What I wrote down while going through the Linux module.
 
-## Template
+- [notes.md](notes.md) - the main notes, commands and what they do
+- [file-system-notes.md](file-system-notes.md) - commands for finding and handling files
 
-When creating a new note, you can use this structure:
-
-```markdown
-# Topic Name
-
-## Key Concepts
-
-- Point 1
-- Point 2
-
-## Commands
-
-`command` - what it does
-
-## Examples
-
-(code examples)
-
-## What I Learned
-
-(your own summary)
-```
-
-## Your Notes
-
-- [ ] Add your first note
-
+I use these to look things up when I forget a command. The practice is in [labs](../labs).

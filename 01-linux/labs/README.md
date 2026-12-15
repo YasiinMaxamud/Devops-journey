@@ -1,36 +1,10 @@
-# Labs
+# Linux labs
 
-Document your completed labs here.
+The hands-on part of the Linux module. I ran everything here myself and wrote down what happened.
 
-## Template
+- [permissions.md](permissions.md) - who can read, write and run a file, and how to change it
+- [processmanagement.md](processmanagement.md) - looking at what's running and stopping it
+- [textprocess.md](textprocess.md) - listing users from a file with grep and awk
+- [bandit-levels.md](bandit-levels.md) - OverTheWire Bandit levels 0 to 15, including what went wrong
 
-When documenting a lab, include:
-
-```markdown
-# Lab: [Lab Name]
-
-## Objective
-
-What was the goal?
-
-## Commands Used
-
-(the commands you ran)
-
-## Output
-
-(what happened)
-
-## Challenges
-
-Any issues you hit and how you solved them.
-
-## What I Learned
-
-Key takeaways from this lab.
-```
-
-## Completed Labs
-
-- [ ] Add your first lab
-
+Bandit is the longest one. Level 12 was a file compressed over and over, and I overwrote my own work halfway through and had to redo it.
