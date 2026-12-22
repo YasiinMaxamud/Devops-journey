@@ -1,36 +1,10 @@
-# Labs
+# Bash Labs
 
-Document your completed labs here.
+The four challenges from the Bash module. Each file has the script, an explanation, the real output and what I learned.
 
-## Template
+1. [Calculator](challenge1-calculator.md) - user input, maths and stopping a divide by 0
+2. [File operations](challenge2-file-operations.md) - making folders and files, and writing the date into a file
+3. [File checker](challenge3-file-checker.md) - checking if a file exists and what permissions it has
+4. [Backup](challenge4-backup.md) - copying .txt files into a folder named with the date and time
 
-When documenting a lab, include:
-
-```markdown
-# Lab: [Lab Name]
-
-## Objective
-
-What was the goal?
-
-## Commands Used
-
-(the commands you ran)
-
-## Output
-
-(what happened)
-
-## Challenges
-
-Any issues you hit and how you solved them.
-
-## What I Learned
-
-Key takeaways from this lab.
-```
-
-## Completed Labs
-
-- [ ] Add your first lab
-
+To run one, copy the script into a file and use `bash filename.sh`.
