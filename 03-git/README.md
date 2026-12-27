@@ -1,47 +1,21 @@
-# 03 - Git
+# Git
 
-Version control is a non-negotiable skill. Every company uses Git.
+My notes and labs from the Git module. I practised in a separate repo with two clones on my laptop, one as me and one acting as a teammate, so I could push, pull and cause conflicts like you would on a team.
 
-## What You'll Learn
+## Notes
 
-- Repository basics (init, clone)
-- Staging and committing
-- Branching and merging
-- Handling merge conflicts
-- Working with remotes
-- Git workflows (GitFlow, trunk-based)
-- Collaboration with PRs
+- [Git lab notes](notes/git-lab-notes.md) - pull requests, stash, cherry-pick, .gitignore and pre-commit
+- [Undoing and rewriting commits](notes/undoing-and-rewriting.md) - restore, reset, revert, amend and rebase
 
-## Folder Structure
+## Labs
 
-```
-03-git/
-├── notes/       # Your notes from lessons
-├── labs/        # Completed lab exercises
-└── projects/    # Hands-on projects
-```
+1. [Merge conflict](labs/merge-conflict.md) - two clones change the same line, then I fix the conflict
+2. [Port check script](labs/port-check.md) - a small script taken through a branch, a pull request and a merge
 
-## Suggested Projects
+## Things that caught me out
 
-- [ ] Create a repo with a proper branching strategy
-- [ ] Simulate and resolve merge conflicts
-- [ ] Set up branch protection rules
-- [ ] Create a PR template
-
-## Key Commands
-
-```bash
-git status          # Check current state
-git add .           # Stage changes
-git commit -m ""    # Commit with message
-git push            # Push to remote
-git pull            # Pull from remote
-git branch          # List branches
-git checkout -b     # Create and switch branch
-git merge           # Merge branches
-```
-
-## Resources
-
-- [Git Documentation](https://git-scm.com/doc)
-- [GitHub Flow](https://docs.github.com/en/get-started/quickstart/github-flow)
+- A failed pre-commit check stops the commit. I pushed anyway and my work wasn't on GitHub
+- `git commit --amend` changes the last commit, which might not be the one you think it is
+- `git reset --hard` clears your files too, not just the commit
+- `git pull` downloads other branches but doesn't switch you to them
+- `sed` gives no error when it finds nothing to replace
